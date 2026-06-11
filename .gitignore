@@ -1,0 +1,53 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+out/
+
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# EF
+# Keep migrations tracked
+
+# Uploads (runtime files)
+backend/wwwroot/uploads/*
+!backend/wwwroot/uploads/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+appsettings.Local.json
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test
+coverage/
+TestResults/
